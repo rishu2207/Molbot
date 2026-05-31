@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    /* ─── Module System ─────────────────────────────────────────────────
+     * Node16 is required for:
+     *   1. @modelcontextprotocol/sdk (ESM-only with .js extensions in imports)
+     *   2. Proper ESM interop with "type": "module" in package.json
+     * ─────────────────────────────────────────────────────────────────── */
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "target": "ES2022",
+
+    /* ─── Output ────────────────────────────────────────────────────── */
+    "outDir": "./dist",
+    "rootDir": ".",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+
+    /* ─── Strictness ────────────────────────────────────────────────── */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+
+    /* ─── Interop ───────────────────────────────────────────────────── */
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*", "mcp-servers/**/*", "scripts/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

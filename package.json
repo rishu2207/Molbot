@@ -1,0 +1,33 @@
+{
+  "name": "molbot",
+  "version": "1.0.0",
+  "description": "A Slack AI agent assistant with RAG, MCP tools, and persistent memory",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/src/index.js",
+    "seed-rag": "tsx scripts/seed-rag.ts",
+    "mcp:github": "tsx mcp-servers/github/index.ts",
+    "mcp:notion": "tsx mcp-servers/notion/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@notionhq/client": "^2.3.0",
+    "@slack/bolt": "^4.1.0",
+    "chromadb": "^1.10.0",
+    "dotenv": "^16.4.0",
+    "node-cron": "^3.0.3",
+    "octokit": "^4.1.0",
+    "openai": "^4.78.0",
+    "winston": "^3.17.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
